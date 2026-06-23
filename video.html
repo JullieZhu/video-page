@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video</title>
+<style>
+body {
+  margin: 0;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+</style>
+</head>
+
+<body>
+
+<video
+  src="https://2026retailappvideogroup5-1446487256.cos.eu-frankfurt.myqcloud.com/retailappvideo.mp4"
+  autoplay
+  muted
+  playsinline
+  controls
+></video>
+
+<script>
+document.addEventListener("click", function () {
+  const v = document.querySelector("video");
+  if (v.requestFullscreen) {
+    v.requestFullscreen();
+  }
+});
+</script>
+
+</body>
+</html>
